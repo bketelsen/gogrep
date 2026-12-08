@@ -1,8 +1,7 @@
 FROM golang
-RUN go get -u github.com/golang/dep/cmd/dep
-RUN go env
-ADD . /go/src/github.com/bketelsen/gogrep
-WORKDIR /go/src/github.com/bketelsen/gogrep
-RUN make clean
+WORKDIR /src
+COPY go.mod go.sum ./
+RUN go mod download
+COPY . .
 RUN make
-CMD /go/src/github.com/bketelsen/gogrep/bin/gogrep
+ENTRYPOINT ["/src/bin/gogrep"]

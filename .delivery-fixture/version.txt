@@ -1,1 +1,1 @@
-Fixture version A, sample f505f50c420b.
+Fixture version B, sample 922cf6bce003.

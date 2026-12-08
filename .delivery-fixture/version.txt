@@ -1,1 +1,1 @@
-Fixture version A.
+Fixture version B.

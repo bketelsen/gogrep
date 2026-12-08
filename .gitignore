@@ -1,5 +1,5 @@
 gogrep
 vendor/
-/.GOPATH
+/build/
 /bin
 .envrc

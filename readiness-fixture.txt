@@ -1,0 +1,1 @@
+Fixture for the head-specific readiness check.

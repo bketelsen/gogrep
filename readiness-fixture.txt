@@ -1,1 +1,2 @@
 Fixture for the head-specific readiness check.
+Second revision for the recovery test.
